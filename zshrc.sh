@@ -27,9 +27,6 @@ export PATH="$HOME/.bun/bin:$PATH"
 # homebrew
 eval "$(/opt/homebrew/bin/brew shellenv)"
 
-# gradle
-alias gradle="$HOME/Developer/gradle-9.3.1/bin/gradle"
-
 # graalvm
 export GRAALVM_HOME="/opt/homebrew/opt/graalvm/libexec/graalvm.jdk/Contents/Home"
 export JAVA_HOME="$GRAALVM_HOME"
